@@ -1,0 +1,2 @@
+Inventory Error: cannot import name 'PatientViewSet' from 'blood_donation.views' (C:\Users\Drslo\Downloads\UpdatedProject\project\backend\blood_donation\views.py)
+Add Inventory Error: cannot import name 'PatientViewSet' from 'blood_donation.views' (C:\Users\Drslo\Downloads\UpdatedProject\project\backend\blood_donation\views.py)
